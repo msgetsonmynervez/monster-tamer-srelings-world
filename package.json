@@ -1,0 +1,14 @@
+{
+  "name": "monster-tamer-srelings-world",
+  "version": "1.0.0",
+  "description": "Monster Tamer: Sreling's World - a Pokemon-like RPG built with Phaser 3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx --yes http-server -p 8080 -c-1 .",
+    "build": "bash ./deploy/bundle.sh",
+    "deploy": "npm run build && npx --yes wrangler deploy",
+    "preview": "npm run build && npx --yes http-server -p 8080 -c-1 ./dist"
+  },
+  "license": "MIT"
+}

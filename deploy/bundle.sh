@@ -1,20 +1,20 @@
 #!/usr/bin/env bash
 set -e
 
-# download required assets for the game
-curl https://github.com/devshareacademy/monster-tamer/releases/download/assets/all-game-assets.zip -LO
-rm -rf dist
-mkdir dist
-unzip all-game-assets.zip -d dist
-rm -rf dist/__MACOSX
-rm -rf dist/assets/.gitkeep
+# Build a static distribution of the game in ./dist
+# All assets are committed to the repository, so no downloads are required.
 
-# bundle up the game now
-mkdir dist/src
+cd "$(dirname "$0")/.."
+
+rm -rf dist
+mkdir -p dist/assets dist/src
+
+cp -R ./assets/. dist/assets
 cp -R ./src/. dist/src
 cp ./index.html dist/index.html
+cp ./favicon.ico dist/favicon.ico
 
-# copy the json files from the branch we are on
-rm -rf dist/assets/data
-mkdir dist/assets/data
-cp -R ./assets/data/. dist/assets/data
+# the bundled type definitions are only needed for local development
+rm -f dist/src/types/phaser.d.ts dist/src/types/webfontloader.d.ts
+
+echo "Build complete. Static site is in ./dist"

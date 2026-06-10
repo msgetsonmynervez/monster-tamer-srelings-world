@@ -14,7 +14,7 @@
         "requires": ["FOUND_PROFESSOR"],
         "type": "MESSAGE",
         "data": {
-          "messages": ["You should take a quick rest."]
+          "messages": ["You should take a quick rest.", "Listening to what you need is a skill. I am proud of you."]
         }
       },
       {
@@ -35,7 +35,7 @@
         "requires": ["FOUND_PROFESSOR"],
         "type": "MESSAGE",
         "data": {
-          "messages": ["Oh good! You and your monsters are looking great!"]
+          "messages": ["Oh good! You and your monsters are looking great!", "Remember, come back whenever you need to recharge."]
         }
       }
     ]
@@ -55,7 +55,10 @@
         "requires": ["FOUND_PROFESSOR"],
         "type": "MESSAGE",
         "data": {
-          "messages": ["Make sure you read the signposts for helpful tips!"]
+          "messages": [
+            "Make sure you read the signposts for helpful tips!",
+            "The route north is long. There are rest stops along the way for a reason."
+          ]
         }
       }
     ]
@@ -68,7 +71,7 @@
         "requires": [],
         "type": "MESSAGE",
         "data": {
-          "messages": ["You can save your game from the menu.", "To open the menu, press the ENTER key."]
+          "messages": ["You can save your game from the menu.", "To open the menu, press the ENTER key.", "Save often! That way you can stop whenever you need a break."]
         }
       }
     ]
@@ -98,7 +101,7 @@
         "requires": ["TRAINER_DEFEATED"],
         "type": "MESSAGE",
         "data": {
-          "messages": ["That was great battle!"]
+          "messages": ["That was a great battle!", "You fought smart, not just hard. That is how real trainers win."]
         }
       }
     ]
@@ -128,7 +131,7 @@
         "requires": ["TRAINER_DEFEATED"],
         "type": "MESSAGE",
         "data": {
-          "messages": ["I'll have to get stronger."]
+          "messages": ["I'll have to get stronger.", "You had a plan for every move. A plan beats power every time."]
         }
       }
     ]
@@ -141,7 +144,11 @@
         "requires": [],
         "type": "MESSAGE",
         "data": {
-          "messages": ["You should make sure to stock up on items."]
+          "messages": [
+            "You should make sure to stock up on items.",
+            "Some trainers go all-in on one big trip. Others take short trips with breaks in between.",
+            "Both strategies win battles. What works for you?"
+          ]
         }
       }
     ]
@@ -154,7 +161,7 @@
         "requires": [],
         "type": "MESSAGE",
         "data": {
-          "messages": ["I would stay out of the spooky forest."]
+          "messages": ["I would stay out of the spooky forest.", "And if you do go in, go rested. That place drains everyone."]
         }
       }
     ]
@@ -167,7 +174,7 @@
         "requires": [],
         "type": "MESSAGE",
         "data": {
-          "messages": ["Make sure you heal your team before you head out!"]
+          "messages": ["Make sure you heal your team before you head out!", "Taking care of yourself first is not lost time. It is preparation."]
         }
       }
     ]
@@ -210,7 +217,17 @@
         "requires": [],
         "type": "MESSAGE",
         "data": {
-          "messages": ["Feel free to rest here."]
+          "messages": [
+            "Welcome to the rest house. Everyone is welcome here, no judgment.",
+            "Take all the time you need."
+          ]
+        }
+      },
+      {
+        "requires": ["LEARNED_PACING_LESSON"],
+        "type": "MESSAGE",
+        "data": {
+          "messages": ["I am glad you know when to rest.", "Most trainers push too hard and end up here anyway."]
         }
       },
       {
@@ -231,7 +248,7 @@
         "requires": [],
         "type": "MESSAGE",
         "data": {
-          "messages": ["Oh good! You and your monsters are looking great!"]
+          "messages": ["Oh good! You and your monsters are looking great!", "Your monsters are ready to go, and more importantly, so are you."]
         }
       }
     ]

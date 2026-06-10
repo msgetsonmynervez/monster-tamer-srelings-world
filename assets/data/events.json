@@ -25,8 +25,14 @@
           "id": 1001,
           "messages": [
             "I know all kids must leave home one day...",
-            "Right! I must be strong.",
-            "The professor next door was looking for you."
+            "But before you go, I want to talk about something.",
+            "You know your body better than anyone.",
+            "With your MS, some days will be easier than others.",
+            "That is not weakness. That is information.",
+            "The best trainers listen to their bodies.",
+            "Rest when you need to. That is strategy, not giving up.",
+            "Right! I must be strong... and smart about it.",
+            "That's my kid. The professor next door was looking for you."
           ]
         }
       },
@@ -41,6 +47,12 @@
         "type": "REMOVE_NPC",
         "data": {
           "id": 1001
+        }
+      },
+      {
+        "type": "ADD_FLAG",
+        "data": {
+          "flag": "PLAYER_MS_ACKNOWLEDGED"
         }
       },
       {
@@ -89,6 +101,21 @@
         }
       },
       {
+        "type": "TALK_TO_PLAYER",
+        "data": {
+          "id": 1002,
+          "messages": [
+            "One more thing before you go.",
+            "I have multiple sclerosis, just like you.",
+            "It taught me something important...",
+            "The strongest trainers are not the ones who push the hardest.",
+            "They are the ones who know their own rhythm.",
+            "Plan your route. Rest on purpose. Battle on your terms.",
+            "Pace yourself out there. That is your superpower."
+          ]
+        }
+      },
+      {
         "type": "RETRACE_PATH",
         "data": {
           "id": 1002,
@@ -111,6 +138,71 @@
         "type": "ADD_FLAG",
         "data": {
           "flag": "FOUND_PROFESSOR"
+        }
+      },
+      {
+        "type": "ADD_FLAG",
+        "data": {
+          "flag": "PROFESSOR_MS_DISCUSSED"
+        }
+      }
+    ]
+  },
+  "3": {
+    "requires": ["FOUND_PROFESSOR"],
+    "events": [
+      {
+        "type": "ADD_NPC",
+        "data": {
+          "direction": "DOWN",
+          "x": 20,
+          "y": 52,
+          "frame": 70,
+          "id": 1003,
+          "animationKeyPrefix": "NPC_8"
+        }
+      },
+      {
+        "type": "MOVE_TO_PLAYER",
+        "data": {
+          "id": 1003
+        }
+      },
+      {
+        "type": "TALK_TO_PLAYER",
+        "data": {
+          "id": 1003,
+          "messages": [
+            "Hey there, trainer. You look wiped out.",
+            "...Yeah. Some days are harder than others. Today is one of them.",
+            "That makes sense. The road between towns takes a lot out of anyone.",
+            "Can I share what works for me? Pick your battles. Literally.",
+            "Focus on the fights that matter to you, and rest in between.",
+            "Your monsters will be fresher, and so will you.",
+            "There is a rest house in the next town. No shame in using it.",
+            "Pacing is not falling behind. It is how you finish the journey.",
+            "Thanks. I needed to hear that today.",
+            "We all do sometimes. Safe travels, trainer."
+          ]
+        }
+      },
+      {
+        "type": "RETRACE_PATH",
+        "data": {
+          "id": 1003,
+          "direction": "DOWN"
+        }
+      },
+      {
+        "type": "REMOVE_NPC",
+        "data": {
+          "id": 1003
+        }
+      },
+      {
+        "type": "ADD_FLAG",
+        "data": {
+          "flag": "LEARNED_PACING_LESSON"
         }
       }
     ]

@@ -1,6 +1,3 @@
-/assets/images
-/assets/fonts
-/assets/audio
 .DS_Store
 tasks-wip.todo
 notes.md
@@ -9,4 +6,6 @@ node_modules
 
 # related to bundling
 all-game-assets.zip
+all-game-assets-v2.zip
 /dist
+.wrangler

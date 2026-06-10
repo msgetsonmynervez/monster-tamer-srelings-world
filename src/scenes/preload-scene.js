@@ -232,9 +232,9 @@ export class PreloadScene extends BaseScene {
 
     // load audio
     this.load.setPath('assets/audio/xDeviruchi');
-    this.load.audio(AUDIO_ASSET_KEYS.MAIN, 'And-the-Journey-Begins.wav');
-    this.load.audio(AUDIO_ASSET_KEYS.BATTLE, 'Decisive-Battle.wav');
-    this.load.audio(AUDIO_ASSET_KEYS.TITLE, 'Title-Theme.wav');
+    this.load.audio(AUDIO_ASSET_KEYS.MAIN, 'And-the-Journey-Begins.ogg');
+    this.load.audio(AUDIO_ASSET_KEYS.BATTLE, 'Decisive-Battle.ogg');
+    this.load.audio(AUDIO_ASSET_KEYS.TITLE, 'Title-Theme.ogg');
     this.load.setPath('assets/audio/leohpaz');
     this.load.audio(AUDIO_ASSET_KEYS.CLAW, '03_Claw_03.wav');
     this.load.audio(AUDIO_ASSET_KEYS.GRASS, '03_Step_grass_03.wav');

@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers configuration for deploying the game as a static site.
+  // Deploy with: npm run deploy   (or: npm run build && npx wrangler deploy)
+  "name": "monster-tamer-srelings-world",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
